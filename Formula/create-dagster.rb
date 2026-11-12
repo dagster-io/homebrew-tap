@@ -1,21 +1,21 @@
 class CreateDagster < Formula
   desc "The create-dagster application"
   homepage "https://github.com/dagster-io/dagster"
-  version "1.13.29"
+  version "1.13.30"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/dagster-io/dagster/releases/download/1.13.29/create-dagster-aarch64-apple-darwin.tar.xz"
-      sha256 "c88207e46487d39431f98681465c144ea549c1aa3828e66067dc5eaf0a64e40a"
+      url "https://github.com/dagster-io/dagster/releases/download/1.13.30/create-dagster-aarch64-apple-darwin.tar.xz"
+      sha256 "b641396a6f98729c406e8c91a40915baf0b2109e0736bd4262aaaadb30263347"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dagster-io/dagster/releases/download/1.13.29/create-dagster-x86_64-apple-darwin.tar.xz"
-      sha256 "f2a29c87dcf2cc84f3df1b54c9679aa5bbb88edb90fad702e3c5085447b88ada"
+      url "https://github.com/dagster-io/dagster/releases/download/1.13.30/create-dagster-x86_64-apple-darwin.tar.xz"
+      sha256 "4df48f6978937241d4916f89dd4f3a69aacc1d90e4d9fd57078d91ccd067da09"
     end
   end
   if OS.linux?
     if Hardware::CPU.intel?
-      url "https://github.com/dagster-io/dagster/releases/download/1.13.29/create-dagster-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "3741fe976873bf1e339cdf751d3f8a4c154cc98af7b1b2285bbfd1282111fbd8"
+      url "https://github.com/dagster-io/dagster/releases/download/1.13.30/create-dagster-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "0526cde4a07dbe880a2ed68b8017c10ecb35b91ea241080d4935e1748a5d6f6e"
     end
   end
   license "Apache-2.0"
